@@ -1,0 +1,270 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2960" height="900" viewBox="0 0 2960 900">
+  <!-- ARTBOARD 1: Main TeamSpeak Desktop Client UI (1440x900) -->
+  <g id="UI_Main_Client_1440x900">
+    <rect x="0" y="0" width="1440" height="900" fill="#17191D" />
+
+    <!-- Top Application Menu Bar -->
+    <rect x="0" y="0" width="1440" height="40" fill="#1B1D22" />
+    <line x1="0" y1="40" x2="1440" y2="40" stroke="#343842" />
+    <rect x="12" y="8" width="24" height="24" rx="6" fill="#4C8DFF" />
+    <text x="24" y="24" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="11" font-weight="700" text-anchor="middle">TS</text>
+    <text x="44" y="24" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" font-weight="600">TeamSpeak VoIP System</text>
+    <text x="210" y="24" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="12">Connections    Server    Channel    Tools    Settings    Help</text>
+    <rect x="1140" y="8" width="180" height="24" rx="6" fill="#202329" stroke="#343842" />
+    <text x="1152" y="24" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11">Search channels or users...</text>
+    <circle cx="1396" cy="20" r="5" fill="#F5B942" />
+    <circle cx="1412" cy="20" r="5" fill="#38C77B" />
+    <circle cx="1428" cy="20" r="5" fill="#E45B65" />
+
+    <!-- Left Server Rail -->
+    <rect x="0" y="40" width="56" height="804" fill="#1B1D22" />
+    <line x1="56" y1="40" x2="56" y2="844" stroke="#343842" />
+    <rect x="8" y="54" width="40" height="40" rx="10" fill="#252830" stroke="#343842" />
+    <text x="28" y="78" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="10" font-weight="600" text-anchor="middle">HOME</text>
+    <rect x="8" y="106" width="40" height="40" rx="10" fill="#4C8DFF" />
+    <text x="28" y="130" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12" font-weight="700" text-anchor="middle">RT</text>
+    <rect x="8" y="156" width="40" height="40" rx="10" fill="#252830" stroke="#343842" />
+    <text x="28" y="180" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" font-weight="600" text-anchor="middle">GC</text>
+    <rect x="8" y="206" width="40" height="40" rx="10" fill="#252830" stroke="#343842" />
+    <text x="28" y="230" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" font-weight="600" text-anchor="middle">SG</text>
+    <rect x="8" y="790" width="40" height="40" rx="10" fill="#252830" stroke="#4C8DFF" />
+    <text x="28" y="814" fill="#68B9FF" font-family="Inter, sans-serif" font-size="10" font-weight="700" text-anchor="middle">STAT</text>
+
+    <!-- Channel Tree Sidebar -->
+    <rect x="56" y="40" width="264" height="804" fill="#1B1D22" />
+    <line x1="320" y1="40" x2="320" y2="844" stroke="#343842" />
+    <text x="72" y="68" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="14" font-weight="600">RSI TeamSpeak</text>
+    <circle cx="76" cy="84" r="4" fill="#38C77B" />
+    <text x="86" y="88" fill="#38C77B" font-family="Inter, sans-serif" font-size="11">Connected · localhost:9987</text>
+    <line x1="56" y1="102" x2="320" y2="102" stroke="#343842" />
+
+    <text x="74" y="128" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" font-weight="500"># Lobby</text>
+    <rect x="64" y="140" width="246" height="28" rx="6" fill="#252830" stroke="#4C8DFF" />
+    <text x="74" y="158" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" font-weight="600"># Ruang Diskusi</text>
+    <text x="302" y="158" fill="#68B9FF" font-family="Inter, sans-serif" font-size="10" text-anchor="end">2/10</text>
+    <circle cx="88" cy="182" r="6" fill="#38C77B" />
+    <text x="100" y="186" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="11">Andi (Server Admin)</text>
+    <circle cx="88" cy="204" r="6" fill="#4C8DFF" />
+    <text x="100" y="208" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11">Budi (Normal)</text>
+
+    <text x="90" y="234" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" font-weight="500">↳ Rapat Kelompok</text>
+    <text x="302" y="234" fill="#F5B942" font-family="Inter, sans-serif" font-size="10" text-anchor="end">TP 50</text>
+    <text x="90" y="258" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" font-weight="500">↳ Belajar Basis Data</text>
+    <circle cx="104" cy="278" r="6" fill="#4C8DFF" />
+    <text x="116" y="282" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11">Citra (Normal)</text>
+
+    <text x="74" y="310" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" font-weight="500"># Ruang Musik</text>
+    <text x="74" y="334" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" font-weight="500"># AFK</text>
+    <text x="74" y="358" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" font-weight="500"># Game Night</text>
+    <circle cx="88" cy="378" r="6" fill="#4C8DFF" />
+    <text x="100" y="382" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11">Eko (Normal)</text>
+    <text x="74" y="408" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" font-weight="500"># Kelas Kuliah</text>
+    <text x="302" y="408" fill="#F5B942" font-family="Inter, sans-serif" font-size="10" text-anchor="end">TP 75</text>
+    <circle cx="88" cy="428" r="6" fill="#4C8DFF" />
+    <text x="100" y="432" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11">Lina (Moderator)</text>
+
+    <!-- Main Content Header -->
+    <rect x="320" y="40" width="884" height="58" fill="#202329" />
+    <line x1="320" y1="98" x2="1204" y2="98" stroke="#343842" />
+    <text x="342" y="66" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="14" font-weight="600">Ruang Diskusi</text>
+    <text x="342" y="84" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11">Diskusi tugas RSI, arsitektur DPSI &amp; kolaborasi tim · Opus Voice (Q7) · 2/10</text>
+    <rect x="970" y="54" width="96" height="28" rx="6" fill="#252830" stroke="#343842" />
+    <text x="1018" y="72" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="11" text-anchor="middle">File Browser</text>
+    <rect x="1074" y="54" width="110" height="28" rx="6" fill="#4C8DFF" />
+    <text x="1129" y="72" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Server Analytics</text>
+
+    <!-- Active Voice Stage Cards -->
+    <rect x="342" y="120" width="265" height="72" rx="8" fill="#202329" stroke="#38C77B" />
+    <circle cx="370" cy="156" r="16" fill="#38C77B" />
+    <text x="370" y="160" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="11" font-weight="700" text-anchor="middle">AN</text>
+    <text x="398" y="150" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" font-weight="600">Andi (You)</text>
+    <text x="398" y="168" fill="#38C77B" font-family="Inter, sans-serif" font-size="11">Transmitting · Server Admin · TP 100</text>
+
+    <rect x="622" y="120" width="265" height="72" rx="8" fill="#202329" stroke="#343842" />
+    <circle cx="650" cy="156" r="16" fill="#4C8DFF" />
+    <text x="650" y="160" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="11" font-weight="700" text-anchor="middle">BU</text>
+    <text x="678" y="150" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" font-weight="600">Budi</text>
+    <text x="678" y="168" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11">Listening · Normal · TP 60</text>
+
+    <!-- Channel Text Chat Panel -->
+    <rect x="342" y="212" width="840" height="610" rx="10" fill="#202329" stroke="#343842" />
+    <text x="362" y="238" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" font-weight="600">Channel Text Chat — Ruang Diskusi</text>
+    <line x1="342" y1="252" x2="1182" y2="252" stroke="#343842" />
+    <text x="362" y="280" fill="#68B9FF" font-family="Inter, sans-serif" font-size="12" font-weight="600">Andi</text>
+    <text x="402" y="280" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="10">19:02</text>
+    <text x="362" y="298" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12">Sudah dicek: 0 orphan records di 16 relasi foreign key db_teamspeak_voip.</text>
+    <text x="362" y="330" fill="#68B9FF" font-family="Inter, sans-serif" font-size="12" font-weight="600">Budi</text>
+    <text x="402" y="330" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="10">19:07</text>
+    <text x="362" y="348" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12">Oke, malam ini kita finalisasi dokumen DPSI rev D &amp; diagram analitik.</text>
+    <rect x="362" y="766" width="700" height="38" rx="8" fill="#17191D" stroke="#343842" />
+    <text x="378" y="789" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="12">Message #Ruang Diskusi...</text>
+    <rect x="1072" y="766" width="90" height="38" rx="8" fill="#4C8DFF" />
+    <text x="1117" y="789" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Send</text>
+
+    <!-- Right Members Panel -->
+    <rect x="1204" y="40" width="236" height="804" fill="#1B1D22" />
+    <line x1="1204" y1="40" x2="1204" y2="844" stroke="#343842" />
+    <text x="1220" y="68" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" font-weight="600">Online Members (5/12)</text>
+    <line x1="1204" y1="84" x2="1440" y2="84" stroke="#343842" />
+    <circle cx="1226" cy="108" r="5" fill="#38C77B" />
+    <text x="1240" y="112" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12">Andi · Server Admin</text>
+    <circle cx="1226" cy="134" r="5" fill="#38C77B" />
+    <text x="1240" y="138" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12">Budi · Operator</text>
+    <circle cx="1226" cy="160" r="5" fill="#38C77B" />
+    <text x="1240" y="164" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12">Citra · Normal</text>
+    <circle cx="1226" cy="186" r="5" fill="#38C77B" />
+    <text x="1240" y="190" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12">Eko · Normal</text>
+    <circle cx="1226" cy="212" r="5" fill="#38C77B" />
+    <text x="1240" y="216" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12">Lina · Moderator</text>
+    <text x="1220" y="252" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11" font-weight="600">Offline (7)</text>
+    <text x="1220" y="274" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11">Dewi, Fajar, Gita, Hadi, Indah, Joko, Kiki</text>
+
+    <!-- Bottom Voice Control Bar -->
+    <rect x="0" y="844" width="1440" height="56" fill="#1B1D22" />
+    <line x1="0" y1="844" x2="1440" y2="844" stroke="#343842" />
+    <circle cx="24" cy="872" r="5" fill="#38C77B" />
+    <text x="38" y="869" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" font-weight="600">RSI TeamSpeak · Ruang Diskusi</text>
+    <text x="38" y="885" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11">Channel_Active · Andi (TP 100) · 22 ms</text>
+    <rect x="610" y="856" width="90" height="32" rx="8" fill="#252830" stroke="#343842" />
+    <text x="655" y="876" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" text-anchor="middle">Mic On</text>
+    <rect x="708" y="856" width="96" height="32" rx="8" fill="#252830" stroke="#343842" />
+    <text x="756" y="876" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" text-anchor="middle">Audio On</text>
+    <rect x="812" y="856" width="118" height="32" rx="8" fill="#252830" stroke="#4C8DFF" />
+    <text x="871" y="876" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" text-anchor="middle">PTT [Space]</text>
+    <rect x="1310" y="856" width="110" height="32" rx="8" fill="#E45B65" />
+    <text x="1365" y="876" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Disconnect</text>
+  </g>
+
+  <!-- ARTBOARD 2: Server Analytics (3 Diagrams + Analytical Results Table) (1440x900) -->
+  <g id="UI_Server_Analytics_1440x900">
+    <rect x="1520" y="0" width="1440" height="900" fill="#17191D" />
+    <rect x="1520" y="0" width="1440" height="40" fill="#1B1D22" />
+    <line x1="1520" y1="40" x2="2960" y2="40" stroke="#343842" />
+    <text x="1540" y="24" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" font-weight="600">TeamSpeak VoIP System — Server &amp; Session Analytics (Diagrams + Query Results Table)</text>
+
+    <!-- Left Rail -->
+    <rect x="1520" y="40" width="56" height="804" fill="#1B1D22" />
+    <line x1="1576" y1="40" x2="1576" y2="844" stroke="#343842" />
+
+    <!-- Header -->
+    <text x="1608" y="80" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="18" font-weight="700">Server &amp; Session Analytics (RSI TeamSpeak)</text>
+    <text x="1608" y="100" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="12">Diagram Visual &amp; Tabel Hasil Analitik (db_teamspeak_voip · Q12–Q23)</text>
+
+    <!-- 6 KPI Cards -->
+    <rect x="1608" y="118" width="206" height="66" rx="10" fill="#202329" stroke="#343842" />
+    <text x="1622" y="140" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11">Total Clients</text>
+    <text x="1622" y="168" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="18" font-weight="700">12</text>
+
+    <rect x="1828" y="118" width="206" height="66" rx="10" fill="#202329" stroke="#343842" />
+    <text x="1842" y="140" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11">Active Sessions</text>
+    <text x="1842" y="168" fill="#4C8DFF" font-family="Inter, sans-serif" font-size="18" font-weight="700">5</text>
+
+    <rect x="2048" y="118" width="206" height="66" rx="10" fill="#202329" stroke="#343842" />
+    <text x="2062" y="140" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11">Channels</text>
+    <text x="2062" y="168" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="18" font-weight="700">8</text>
+
+    <rect x="2268" y="118" width="206" height="66" rx="10" fill="#202329" stroke="#343842" />
+    <text x="2282" y="140" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11">Successful Conn.</text>
+    <text x="2282" y="168" fill="#38C77B" font-family="Inter, sans-serif" font-size="18" font-weight="700">68</text>
+
+    <rect x="2488" y="118" width="206" height="66" rx="10" fill="#202329" stroke="#343842" />
+    <text x="2502" y="140" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11">Rejected Conn.</text>
+    <text x="2502" y="168" fill="#E45B65" font-family="Inter, sans-serif" font-size="18" font-weight="700">11</text>
+
+    <rect x="2708" y="118" width="204" height="66" rx="10" fill="#202329" stroke="#343842" />
+    <text x="2722" y="140" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11">Voice Hours</text>
+    <text x="2722" y="168" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="18" font-weight="700">19.58h</text>
+
+    <!-- Diagram 1: Monthly Connection Bar Chart (Q16) -->
+    <rect x="1608" y="202" width="422" height="218" rx="12" fill="#202329" stroke="#343842" />
+    <text x="1626" y="228" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" font-weight="600">Diagram Koneksi Bulanan (Q16)</text>
+    <line x1="1626" y1="364" x2="2010" y2="364" stroke="#343842" />
+    <rect x="1662" y="313" width="32" height="51" rx="4" fill="#4C8DFF" />
+    <rect x="1698" y="360" width="32" height="4" rx="2" fill="#E45B65" />
+    <text x="1696" y="382" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11" text-anchor="middle">2026-08</text>
+    <rect x="1786" y="285" width="32" height="79" rx="4" fill="#4C8DFF" />
+    <rect x="1822" y="347" width="32" height="17" rx="4" fill="#E45B65" />
+    <text x="1820" y="382" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11" text-anchor="middle">2026-09</text>
+    <rect x="1910" y="261" width="32" height="103" rx="4" fill="#4C8DFF" />
+    <rect x="1946" y="347" width="32" height="17" rx="4" fill="#E45B65" />
+    <text x="1944" y="382" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11" text-anchor="middle">2026-10</text>
+    <text x="1626" y="405" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="10">■ Berhasil (68)   ■ Ditolak (11)</text>
+
+    <!-- Diagram 2: Donut Chart Rincian Penolakan (Q18) -->
+    <rect x="2048" y="202" width="422" height="218" rx="12" fill="#202329" stroke="#343842" />
+    <text x="2066" y="228" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" font-weight="600">Diagram Jenis Penolakan (Q18)</text>
+    <g transform="translate(2142, 320)">
+      <circle cx="0" cy="0" r="42" fill="none" stroke="#17191D" stroke-width="18" />
+      <circle cx="0" cy="0" r="42" fill="none" stroke="#E45B65" stroke-width="18" stroke-dasharray="119.95 263.89" stroke-dashoffset="0" transform="rotate(-90)" />
+      <circle cx="0" cy="0" r="42" fill="none" stroke="#F5B942" stroke-width="18" stroke-dasharray="95.96 263.89" stroke-dashoffset="-119.95" transform="rotate(-90)" />
+      <circle cx="0" cy="0" r="42" fill="none" stroke="#68B9FF" stroke-width="18" stroke-dasharray="47.98 263.89" stroke-dashoffset="-215.91" transform="rotate(-90)" />
+      <text x="0" y="-2" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="16" font-weight="700" text-anchor="middle">11</text>
+      <text x="0" y="14" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="10" text-anchor="middle">Ditolak</text>
+    </g>
+    <circle cx="2232" cy="292" r="5" fill="#E45B65" />
+    <text x="2244" y="296" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="11">REJECTED_BAN (5)</text>
+    <circle cx="2232" cy="322" r="5" fill="#F5B942" />
+    <text x="2244" y="326" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="11">WRONG_PASSWORD (4)</text>
+    <circle cx="2232" cy="352" r="5" fill="#68B9FF" />
+    <text x="2244" y="356" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="11">REJECTED_FULL (2)</text>
+
+    <!-- Diagram 3: Pola Waktu Penggunaan (Q19) -->
+    <rect x="2488" y="202" width="424" height="218" rx="12" fill="#202329" stroke="#343842" />
+    <text x="2506" y="228" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" font-weight="600">Diagram Pola Waktu Penggunaan (Q19)</text>
+    <text x="2506" y="264" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="11">1. Pagi (05:00 – 11:59)</text>
+    <text x="2892" y="264" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11" text-anchor="end">0 sesi</text>
+    <rect x="2506" y="274" width="386" height="10" rx="4" fill="#17191D" />
+    <rect x="2506" y="274" width="4" height="10" rx="4" fill="#68B9FF" />
+
+    <text x="2506" y="314" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="11">2. Siang-Sore (12:00 – 17:59)</text>
+    <text x="2892" y="314" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11" text-anchor="end">9 sesi</text>
+    <rect x="2506" y="324" width="386" height="10" rx="4" fill="#17191D" />
+    <rect x="2506" y="324" width="51" height="10" rx="4" fill="#F5B942" />
+
+    <text x="2506" y="364" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="11">3. Malam (18:00 – 04:59)</text>
+    <text x="2892" y="364" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11" text-anchor="end">59 sesi</text>
+    <rect x="2506" y="374" width="386" height="10" rx="4" fill="#17191D" />
+    <rect x="2506" y="374" width="335" height="10" rx="4" fill="#38C77B" />
+
+    <!-- Analytical Result Table (Q16) -->
+    <rect x="1608" y="440" width="1304" height="392" rx="12" fill="#202329" stroke="#343842" />
+    <text x="1626" y="468" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="13" font-weight="600">Tabel Hasil Analitik: Q16 — Tren Koneksi Per Bulan (Query 5.1)</text>
+    <rect x="1609" y="486" width="1302" height="38" fill="#1B1D22" />
+    <text x="1628" y="509" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11" font-weight="600">Bulan</text>
+    <text x="1920" y="509" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11" font-weight="600" text-anchor="end">Total Percobaan</text>
+    <text x="2140" y="509" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11" font-weight="600" text-anchor="end">Berhasil</text>
+    <text x="2360" y="509" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11" font-weight="600" text-anchor="end">Ditolak</text>
+    <text x="2610" y="509" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11" font-weight="600" text-anchor="end">Persen Ditolak</text>
+    <text x="2886" y="509" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11" font-weight="600" text-anchor="end">Jam Bicara</text>
+
+    <line x1="1608" y1="524" x2="2912" y2="524" stroke="#343842" />
+    <text x="1628" y="548" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12">2026-08</text>
+    <text x="1920" y="548" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="12" text-anchor="end">16</text>
+    <text x="2140" y="548" fill="#38C77B" font-family="Inter, sans-serif" font-size="12" text-anchor="end">15</text>
+    <text x="2360" y="548" fill="#E45B65" font-family="Inter, sans-serif" font-size="12" text-anchor="end">1</text>
+    <text x="2610" y="548" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="12" text-anchor="end">6.3%</text>
+    <text x="2886" y="548" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" text-anchor="end">4.51</text>
+
+    <line x1="1608" y1="564" x2="2912" y2="564" stroke="#343842" />
+    <text x="1628" y="588" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12">2026-09</text>
+    <text x="1920" y="588" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="12" text-anchor="end">28</text>
+    <text x="2140" y="588" fill="#38C77B" font-family="Inter, sans-serif" font-size="12" text-anchor="end">23</text>
+    <text x="2360" y="588" fill="#E45B65" font-family="Inter, sans-serif" font-size="12" text-anchor="end">5</text>
+    <text x="2610" y="588" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="12" text-anchor="end">17.9%</text>
+    <text x="2886" y="588" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" text-anchor="end">7.29</text>
+
+    <line x1="1608" y1="604" x2="2912" y2="604" stroke="#343842" />
+    <text x="1628" y="628" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12">2026-10</text>
+    <text x="1920" y="628" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="12" text-anchor="end">35</text>
+    <text x="2140" y="628" fill="#38C77B" font-family="Inter, sans-serif" font-size="12" text-anchor="end">30</text>
+    <text x="2360" y="628" fill="#E45B65" font-family="Inter, sans-serif" font-size="12" text-anchor="end">5</text>
+    <text x="2610" y="628" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="12" text-anchor="end">14.3%</text>
+    <text x="2886" y="628" fill="#E8EAF0" font-family="Inter, sans-serif" font-size="12" text-anchor="end">7.78</text>
+
+    <line x1="1608" y1="644" x2="2912" y2="644" stroke="#343842" />
+    <text x="1628" y="676" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11">Total Agregat: 79 Percobaan Koneksi (68 Berhasil, 11 Ditolak · 19.58 Jam Bicara)</text>
+    <text x="1628" y="702" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11">Top Channel Aktivitas (Q20): Ruang Diskusi (13) · Belajar Basis Data (7) · Lobby (8) · Kelas Kuliah (6)</text>
+    <text x="1628" y="728" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11">Hari Tersibuk (Q21): 2026-09-22 (Tuesday) — 8 Koneksi Berhasil · 181.7 Menit Bicara</text>
+    <text x="1628" y="754" fill="#9DA4B0" font-family="Inter, sans-serif" font-size="11">Storage Berkas (Q23): 15 Berkas Channel (Attachment: 11, Icon: 2, Avatar: 2)</text>
+  </g>
+</svg>
